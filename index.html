@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Landing Pages</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section id="galgotias-university">
+        <header class="main-header">
+            <div class="container">
+                <a href="#" class="logo">
+                    <img src="galgotias-university-logo-png_seeklogo-389692.png" alt="Galgotias University Logo" height="45">
+                </a>
+                <nav>
+                    <button id="galgotias-show-fees-btn" class="button-secondary">Check Course-wise Fees</button>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container">
+                    <h1>A New Era of Learning Begins Here</h1>
+                    <p>Galgotias University is where the next generation of leaders, innovators, and thinkers are born.</p>
+                    <a href="#galgotias-apply" class="button-primary">Apply Now</a>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <div class="container">
+                    <h2 class="section-title">Why Galgotias University?</h2>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <h3>Overview</h3>
+                            <p>With a NAAC A+ accreditation, Galgotias is a research-focused university with a 52-acre campus and 30,000+ students.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Placements</h3>
+                            <p>Top-tier placements with over 850+ recruiters (Amazon, Microsoft, Google) and a highest package of ₹1.5 CR/pa.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Courses</h3>
+                            <p>200+ programs in Engineering, Business, Law, Arts, and Medical Sciences, all designed with industry experts.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Facilities</h3>
+                            <p>World-class labs, modern libraries, on-campus hostels, a 24/7 medical center, and extensive sports facilities.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="galgotias-apply" class="form-section">
+                <div class="container form-container">
+                    <div class="form-text">
+                        <h2>Get Admission Details</h2>
+                        <p>Take the first step towards a world-class education. Fill out the form to get our e-brochure and application details.</p>
+                        <ul>
+                            <li>NAAC A+ Accredited</li>
+                            <li>5-Star Rating for Teaching</li>
+                            <li>Industry-Focused Programs</li>
+                        </ul>
+                        <a href="#" class="button-tertiary">Download Brochure</a>
+                    </div>
+
+                    <form id="galgotias-lead-form" class="form-card">
+                        <h3>Request Information</h3>
+                        <div class="form-group">
+                            <label for="galgotias-name">Full Name</label>
+                            <input type="text" id="galgotias-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="galgotias-email">Email Address</label>
+                            <input type="email" id="galgotias-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="galgotias-phone">Phone Number (10-digit)</label>
+                            <input type="tel" id="galgotias-phone" name="phone" pattern="[0-9]{10}" title="Please enter a 10-digit Indian phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="galgotias-state">State</label>
+                            <input type="text" id="galgotias-state" name="state" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="galgotias-course">Course Interested</label>
+                            <select id="galgotias-course" name="course" required>
+                                <option value="" disabled selected>Select a program</option>
+                                <option value="B.Tech">B.Tech</option>
+                                <option value="MBA">MBA</option>
+                                <option value="BBA">BBA</option>
+                                <option value="BCA">BCA</option>
+                                <option value="Law">Law (BA-LLB)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="galgotias-year">Intake Year</label>
+                            <select id="galgotias-year" name="year" required>
+                                <option value="2025">2025</option>
+                                <option value="2026">2026</option>
+                            </select>
+                        </div>
+                        <div class="form-group-checkbox">
+                            <input type="checkbox" id="galgotias-consent" name="consent" required>
+                            <label for="galgotias-consent">I agree to be contacted by Galgotias University.</label>
+                        </div>
+                        <button type="submit" id="galgotias-submit-btn" class="button-primary">Apply Now</button>
+                        <p id="galgotias-form-status"></p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <div id="galgotias-fees-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Galgotias Course Fees</h2>
+                <div id="galgotias-fees-data"></div>
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="container">
+                <p>&copy; 2025 Galgotias University. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </section>
+
+    <section id="lpu-university">
+        <header class="main-header">
+            <div class="container">
+                <a href="#" class="logo">
+                    <img src="lpu logo.png" alt="LPU Logo" height="45">
+                </a>
+                <nav>
+                    <button id="lpu-show-fees-btn" class="button-secondary">Check Course-wise Fees</button>
+                    <a href="#" class="button-tertiary">Download Brochure</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container">
+                    <h1>Think BIG. Think LPU.</h1>
+                    <p>Join India's largest private university and unlock your potential.</p>
+                    <a href="#lpu-apply" class="button-primary">Apply Now</a>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <div class="container">
+                    <h2 class="section-title">Why LPU is the Right Choice</h2>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <h3>Overview</h3>
+                            <p>A "mini-world" with students from 70+ countries and a 600-acre campus with world-class infrastructure.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Academics & Courses</h3>
+                            <p>200+ programs with a hands-on, industry-ready curriculum designed to prepare you for the future.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Record Placements</h3>
+                            <p>Highest placements with 2000+ top global brands like Google, Microsoft, and Amazon. Highest package ₹3 Crore.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Campus & Facilities</h3>
+                            <p>Vibrant campus life with a university mall, hospital, and extensive sports facilities for all-round development.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="lpu-apply" class="form-section">
+                <div class="container">
+                    <form id="lpu-lead-form" class="form-card">
+                        <h2>Apply for 2025 Intake</h2>
+                        <div class="form-group">
+                            <label for="lpu-name">Full Name</label>
+                            <input type="text" id="lpu-name" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lpu-email">Email Address</label>
+                            <input type="email" id="lpu-email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lpu-phone">Phone Number (10-digit)</label>
+                            <input type="tel" id="lpu-phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" title="Please enter a 10-digit Indian phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lpu-state">State</label>
+                            <input type="text" id="lpu-state" name="state" placeholder="Enter your state" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lpu-course">Preferred Course</label>
+                            <select id="lpu-course" name="course" required>
+                                <option value="" disabled selected>Select a course</option>
+                                <option value="B.Tech">B.Tech</option>
+                                <option value="MBA">MBA</option>
+                                <option value="BBA">BBA</option>
+                                <option value="BCA">BCA</option>
+                                <option value="Design">Design</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="lpu-year">Intake Year</label>
+                            <select id="lpu-year" name="year" required>
+                                <option value="2025">2025</option>
+                                <option value="2026">2026</option>
+                            </select>
+                        </div>
+                        <div class="form-group-checkbox">
+                            <input type="checkbox" id="lpu-consent" name="consent" required>
+                            <label for="lpu-consent">I agree to be contacted by LPU.</label>
+                        </div>
+                        <button type="submit" id="lpu-submit-btn" class="button-primary">Apply Now</button>
+                        <p id="lpu-form-status"></p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <div id="lpu-fees-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>LPU Course Fees</h2>
+                <div id="lpu-fees-data"></div>
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="container">
+                <p>&copy; 2025 Lovely Professional University. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

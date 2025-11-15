@@ -1,0 +1,690 @@
+/* =================================== */
+/* ===== GALGOTIAS UNIVERSITY STYLES ===== */
+/* =================================== */
+
+/* Scoped CSS Variables */
+#galgotias-university {
+    --primary-color: #003366; 
+    --accent-color: #d11c23; 
+    --background-color: #fdfdfd;
+    --text-color: #4a4a4a;
+    --heading-color: #1a1a1a;
+    --card-bg: #ffffff;
+    --border-radius: 6px;
+    --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --font-family-body: 'Roboto', sans-serif;
+
+    /* Base styles, formerly on 'body' */
+    font-family: var(--font-family-body);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+#galgotias-university .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+#galgotias-university h1, 
+#galgotias-university h2, 
+#galgotias-university h3 {
+    font-family: var(--font-family-body);
+    font-weight: 700;
+    color: var(--heading-color);
+}
+
+#galgotias-university .main-header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1.2rem 0;
+}
+
+#galgotias-university .main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#galgotias-university .logo img {
+    display: block;
+    height: 60px; /* Changed from 45px to make it bigger */
+    width: auto;
+}
+
+#galgotias-university .button-primary, 
+#galgotias-university .button-secondary, 
+#galgotias-university .button-tertiary {
+    display: inline-block;
+    border: none;
+    padding: 12px 28px;
+    border-radius: var(--border-radius);
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    text-align: center;
+}
+
+#galgotias-university .button-primary {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+#galgotias-university .button-primary:hover, 
+#galgotias-university .button-primary:disabled {
+    background-color: #a8161b;
+}
+
+#galgotias-university .button-primary:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#galgotias-university .button-secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+#galgotias-university .button-secondary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* NEW style for "Download Brochure" button */
+#galgotias-university .button-tertiary {
+    background-color: #f0f4f8;
+    color: var(--primary-color);
+    border: 2px solid #e0e0e0;
+    width: 100%; /* Make it full width in its container */
+    margin-top: 1rem;
+}
+#galgotias-university .button-tertiary:hover {
+    background-color: #e0e5e9;
+    border-color: #c0c0c0;
+}
+
+#galgotias-university .hero {
+    background-color: #f0f4f8;
+    color: var(--heading-color);
+    text-align: center;
+    padding: 5rem 0;
+}
+
+#galgotias-university .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#galgotias-university .hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+/* NEW styles for Info Section */
+#galgotias-university .info-section {
+    padding: 4rem 0;
+    background-color: #f9f9f9;
+}
+#galgotias-university .section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+#galgotias-university .info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+#galgotias-university .info-card {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border: 1px solid #e0e0e0;
+}
+#galgotias-university .info-card h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+#galgotias-university .form-section {
+    padding: 4rem 0;
+}
+
+#galgotias-university .form-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+#galgotias-university .form-text h2 {
+    font-size: 2.5rem;
+    margin-top: 0;
+}
+#galgotias-university .form-text ul {
+    list-style-type: '✓ ';
+    padding-left: 1.2rem;
+    font-size: 1.1rem;
+}
+#galgotias-university .form-text li {
+    margin-bottom: 0.5rem;
+}
+
+#galgotias-university .form-card {
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    border: 1px solid #e0e0e0;
+}
+
+#galgotias-university .form-card h3 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+#galgotias-university .form-group { margin-bottom: 1.2rem; }
+#galgotias-university .form-group label { display: block; margin-bottom: 0.3rem; font-size: 0.9rem; }
+#galgotias-university .form-group input, 
+#galgotias-university .form-group select { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: var(--border-radius); 
+    font-size: 1rem; 
+    box-sizing: border-box; 
+    font-family: var(--font-family-body);
+}
+
+/* NEW style for Consent Checkbox */
+#galgotias-university .form-group-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.2rem;
+}
+#galgotias-university .form-group-checkbox input {
+    width: auto;
+    accent-color: var(--primary-color);
+}
+#galgotias-university .form-group-checkbox label {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+#galgotias-university #galgotias-submit-btn { width: 100%; }
+#galgotias-university #galgotias-form-status { text-align: center; margin-top: 1rem; font-weight: 600; min-height: 1.2em; }
+
+/* Your existing modal styles */
+#galgotias-university .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0, 0, 0, 0.6); animation: galgotias-fadeIn 0.3s; }
+#galgotias-university .modal-content { background-color: var(--card-bg); margin: 15% auto; padding: 30px; border: 1px solid #888; width: 90%; max-width: 500px; border-radius: var(--border-radius); box-shadow: 0 5px 15px rgba(0,0,0,0.3); position: relative; animation: galgotias-slideIn 0.3s; }
+#galgotias-university .close-btn { color: #aaa; position: absolute; top: 10px; right: 20px; font-size: 28px; font-weight: bold; }
+#galgotias-university .close-btn:hover, 
+#galgotias-university .close-btn:focus { color: black; text-decoration: none; cursor: pointer; }
+#galgotias-university #galgotias-fees-data p { font-size: 1.1rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; margin: 0 0 0.5rem; }
+#galgotias-university #galgotias-fees-data p:last-child { border-bottom: none; }
+#galgotias-university #galgotias-fees-data span { font-weight: 600; }
+
+#galgotias-university .main-footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+    background-color: #f0f4f8;
+    border-top: 1px solid #e0e0e0;
+    color: #6c757d;
+}
+
+@keyframes galgotias-fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes galgotias-slideIn { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+/* Responsive styles */
+@media (max-width: 950px) {
+    /* Stack info cards */
+    #galgotias-university .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+    #galgotias-university .form-container { grid-template-columns: 1fr; }
+    #galgotias-university .form-text { text-align: center; }
+    #galgotias-university .form-text ul { display: inline-block; text-align: left; }
+}
+
+@media (max-width: 768px) {
+    #galgotias-university .hero h1 { font-size: 2.5rem; }
+    #galgotias-university .modal-content { margin: 25% auto; }
+}
+
+@media (max-width: 600px) {
+    /* Stack info cards on small mobile */
+    #galgotias-university .info-grid {
+        grid-template-columns: 1fr;
+    }
+    #galgotias-university .hero h1 { font-size: 2.2rem; }
+}
+
+
+/* =================================== */
+/* ===== LPU UNIVERSITY STYLES     ===== */
+/* =================================== */
+
+/* Scoped CSS Variables */
+#lpu-university {
+    --lpu-orange: #FF9800;
+    --lpu-blue: #005A9C;
+    --lpu-dark-blue: #003366;
+    --lpu-light-gray: #f4f7fa;
+    --text-dark: #222;
+    --text-light: #555;
+    --white: #ffffff;
+    --border-color: #ddd;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.12);
+
+    /* Base styles, formerly on 'body' */
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--white);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base & Typography */
+#lpu-university * {
+    box-sizing: border-box;
+    /* Don't reset margin/padding here, as it's too aggressive */
+}
+
+#lpu-university h1, 
+#lpu-university h2, 
+#lpu-university h3 {
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: var(--lpu-dark-blue);
+}
+
+#lpu-university h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+#lpu-university h2 {
+    font-size: 2.25rem;
+    text-align: center;
+}
+
+#lpu-university h3 {
+    font-size: 1.25rem;
+    color: var(--lpu-orange);
+}
+
+#lpu-university p {
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+#lpu-university a {
+    text-decoration: none;
+    color: var(--lpu-orange);
+}
+
+#lpu-university img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Layout */
+#lpu-university .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+#lpu-university section {
+    padding: 4rem 0;
+}
+
+#lpu-university .section-title {
+    margin-bottom: 3rem;
+}
+
+/* Buttons */
+#lpu-university .button-primary,
+#lpu-university .button-secondary,
+#lpu-university .button-tertiary {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+#lpu-university .button-primary {
+    background-color: var(--lpu-orange);
+    color: var(--white);
+}
+
+#lpu-university .button-primary:hover {
+    background-color: #e68900;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+#lpu-university .button-secondary {
+    background-color: transparent;
+    color: var(--lpu-dark-blue);
+    border-color: var(--lpu-dark-blue);
+}
+
+#lpu-university .button-secondary:hover {
+    background-color: var(--lpu-dark-blue);
+    color: var(--white);
+}
+
+#lpu-university .button-tertiary {
+    background-color: transparent;
+    color: var(--lpu-dark-blue);
+}
+
+#lpu-university .button-tertiary:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+#lpu-university .main-header {
+    background: var(--white);
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+#lpu-university .main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#lpu-university .main-header .logo img {
+    height: 45px;
+    width: auto;
+}
+
+#lpu-university .main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Hero Section */
+#lpu-university .hero {
+    background: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.7)), 
+                url('https://placehold.co/1600x800/003366/FFFFFF?text=LPU+Campus');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--white);
+    text-align: center;
+    padding: 6rem 0;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#lpu-university .hero h1 {
+    color: var(--white);
+    font-size: 3.5rem;
+}
+
+#lpu-university .hero p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Info Section */
+#lpu-university .info-section {
+    background-color: var(--lpu-light-gray);
+}
+
+#lpu-university .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+#lpu-university .info-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+#lpu-university .info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* Form Section */
+#lpu-university .form-section {
+    background-color: var(--white);
+}
+
+#lpu-university .form-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid #eee;
+}
+
+#lpu-university .form-card h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--lpu-blue);
+}
+
+#lpu-university .form-group {
+    margin-bottom: 1.25rem;
+}
+
+#lpu-university .form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+#lpu-university .form-group input[type="text"],
+#lpu-university .form-group input[type="email"],
+#lpu-university .form-group input[type="tel"],
+#lpu-university .form-group select {
+    width: 100%;
+    padding: 0.85rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box; /* Added for consistency */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#lpu-university .form-group input:focus,
+#lpu-university .form-group select:focus {
+    outline: none;
+    border-color: var(--lpu-orange);
+    box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.2);
+}
+
+#lpu-university .form-group-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#lpu-university .form-group-checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--lpu-blue);
+}
+
+#lpu-university .form-group-checkbox label {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin: 0; /* Override potential label styles */
+}
+
+#lpu-university .form-card button[type="submit"] {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+#lpu-university #lpu-form-status {
+    text-align: center;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+/* Modal */
+#lpu-university .modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    animation: lpu-slide-down 0.4s ease-out; /* Renamed animation */
+}
+
+#lpu-university .modal-content {
+    background-color: var(--white);
+    margin: 10% auto;
+    padding: 2.5rem;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    position: relative;
+    animation: lpu-slide-down 0.4s ease-out; /* Renamed animation */
+}
+
+#lpu-university .close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#lpu-university .close-btn:hover,
+#lpu-university .close-btn:focus {
+    color: var(--text-dark);
+}
+
+#lpu-university .modal-content h2 {
+    text-align: left;
+    color: var(--lpu-blue);
+    margin-bottom: 1.5rem;
+}
+
+#lpu-university #lpu-fees-data {
+    font-size: 1rem;
+}
+
+@keyframes lpu-slide-down { /* Renamed animation */
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Footer */
+#lpu-university .main-footer {
+    background: var(--lpu-dark-blue);
+    color: var(--lpu-light-gray);
+    padding: 2rem 0;
+    text-align: center;
+}
+
+#lpu-university .main-footer p {
+    color: var(--lpu-light-gray);
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #lpu-university h1, 
+    #lpu-university .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    #lpu-university h2 {
+        font-size: 1.75rem;
+    }
+
+    #lpu-university .main-header .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #lpu-university .main-header nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.5rem;
+    }
+    
+    #lpu-university .button-secondary, 
+    #lpu-university .button-tertiary {
+        width: 100%;
+    }
+    
+    #lpu-university .hero {
+        padding: 4rem 0;
+    }
+
+    #lpu-university section {
+        padding: 3rem 0;
+    }
+
+    #lpu-university .form-card {
+        padding: 1.5rem;
+    }
+
+    #lpu-university .modal-content {
+        width: 90%;
+        margin: 20% auto;
+        padding: 1.5rem;
+    }
+}
